@@ -3,6 +3,7 @@
   "description": "Easily upgrade and migrate your Percy SDK to the latest version",
   "version": "1.0.0",
   "license": "MIT",
+  "repository": "https://github.com/percy/percy-migrate-sdk",
   "main": "dist/index.js",
   "type": "module",
   "bin": {
